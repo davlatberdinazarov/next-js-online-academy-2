@@ -1,0 +1,1 @@
+export const LESSON_COMPLETION_THRESHOLD = 0.95;
